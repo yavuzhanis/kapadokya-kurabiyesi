@@ -1,0 +1,740 @@
+{
+  "tr": {
+    "home": "Ana sayfa",
+    "contents_label": "Bu sayfada",
+    "faq_label": "Merak edilenler",
+    "process_label": "Talebinizde belirtmeniz gerekenler",
+    "guide_label": "Mesajınızda neler paylaşabilirsiniz?",
+    "story_headings": {
+      "0": "Bir coğrafyanın hafızası",
+      "2": "Gelenekten ilham alan bir lezzet",
+      "4": "Yolculuğun tadında saklı",
+      "6": "Eve götürülen bir hatıra"
+    },
+    "product_facts": [
+      [
+        "İlk ürünümüz",
+        "Bademli kurabiye"
+      ],
+      [
+        "Lezzet dünyası",
+        "Badem · Tereyağı · Mahlep"
+      ],
+      [
+        "Sunum fikri",
+        "Hediyelik hatıra kutusu"
+      ],
+      [
+        "İçerik bilgisi",
+        "A ve B numuneleri ayrı sunulur"
+      ]
+    ],
+    "production_steps": [
+      [
+        "Badem",
+        "Badem ve badem unu, kurabiyenin öne çıkan malzemeleri."
+      ],
+      [
+        "Tereyağı ve mahlep",
+        "Tereyağı lezzeti ve mahlep aroması bademe eşlik ediyor."
+      ],
+      [
+        "İçerik bilgileri",
+        "A ve B numunelerinin içerikleri ayrı ayrı listeleniyor."
+      ]
+    ],
+    "product_faq": [
+      [
+        "A ve B numunesi nedir?",
+        "İki farklı reçeteye ait içerik listeleridir. Satın aldığınız ürünün içeriği için ambalajına bakın."
+      ],
+      [
+        "Hangi alerjenleri içeriyor?",
+        "Numune içeriklerinde buğday (gluten), badem, süt ürünü ve yumurta bulunur. Güncel bilgi için ürünün ambalajını kontrol edin."
+      ],
+      [
+        "İnternetten sipariş verebilir miyim?",
+        "İnternet üzerinden sipariş henüz açık değil. Satış noktaları açıklandığında bu sitede paylaşılacak."
+      ]
+    ],
+    "corporate_uses": [
+      [
+        "Oteller",
+        "Oda karşılama, misafir hediyesi ve otel içi satış talepleri.",
+        "contact.html?inquiry=hotel#contact-form",
+        "Otel tedariki"
+      ],
+      [
+        "Kurumsal hediyeler",
+        "Çalışanlar ve iş ortakları için hediye talepleri.",
+        "contact.html?inquiry=corporate#contact-form",
+        "Kurumsal hediye talebi"
+      ],
+      [
+        "Mağazalar",
+        "Perakende satış ve ürün tedariki talepleri.",
+        "contact.html?inquiry=retail#contact-form",
+        "Satış noktası başvurusu"
+      ]
+    ],
+    "corporate_process": [
+      [
+        "Kullanım alanı",
+        "Otel, kurumsal hediye veya mağaza için düşündüğünüzü belirtin."
+      ],
+      [
+        "Adet ve tarih",
+        "Yaklaşık adet ve ihtiyaç tarihini paylaşın."
+      ],
+      [
+        "Teslimat yeri",
+        "Teslimat yapılacak il veya bölgeyi ekleyin."
+      ]
+    ],
+    "contact_guide": [
+      [
+        "Ürün hakkında",
+        "İçerik, hatıra kutusu veya ürünü nerede bulabileceğinizle ilgili sorunuzu yazabilirsiniz."
+      ],
+      [
+        "Bir işletme adına",
+        "İşletmenizin türü, düşündüğünüz kullanım, yaklaşık adet ve tarih ihtiyacınızı anlatmaya yardımcı olur."
+      ],
+      [
+        "Özel bir armağan için",
+        "Kime, hangi vesileyle ve kaç kişiye bir Kapadokya hatırası sunmak istediğinizi paylaşabilirsiniz."
+      ]
+    ],
+    "stockist_help": "Doğrulanmış mağaza adı, açık adres ve yol tarifi bağlantısı birlikte paylaşılacak. Böylece ziyaretinizi planlarken ürünün nerede bulunduğunu tek yerden görebileceksiniz.",
+    "stockist_partner": "Kurabiyemizi mağazanızda veya otelinizde sunmak için başvuru yapabilirsiniz.",
+    "stockist_cta": "Perakende iş birliklerini keşfedin",
+    "collection_note": "Bir lezzetle başlayan hikâye. Bugün bademli kurabiyemizi keşfedin; yeni çeşitler hazır olduğunda aynı koleksiyonda yerlerini alacak.",
+    "story_quote": "Bazı yolculuklar, eve dönüldüğünde de devam eder.",
+    "corporate_quote": "Kapadokya’dan bir hatıra.",
+    "inspiration_quote": "Bir yolculuğu bazen tek bir tat hatırlatır.",
+    "photos": {
+      "almond-cookies.webp": "Bademli kurabiye sunumu · örnek fotoğraf",
+      "cookie-detail.webp": "Lezzetin dokusuna yakından bir bakış.",
+      "cookie-tin.webp": "Yolculuk hatırası için metal kutu sunumu.",
+      "cookie-box.webp": "Birlikte paylaşılacak bir kutu.",
+      "gift-box.webp": "Armağan vermenin küçük ayrıntıları.",
+      "floral-tin.webp": "Çiçekli metal kutu tasarımı",
+      "copper-tin.webp": "Bakır tonlu metal kutu tasarımı",
+      "floral-carton.webp": "Çiçekli kutu tasarımı",
+      "copper-carton.webp": "Bakır tonlu kutu tasarımı",
+      "floral-lid.webp": "Kapak deseni"
+    },
+    "pages": {
+      "project-01.html": {
+        "label": "Hikâyemiz",
+        "chapters": [
+          [
+            "#full-story",
+            "Hikâyeyi okuyun"
+          ],
+          [
+            "#memory",
+            "Hatırayı keşfedin"
+          ],
+          [
+            "project-02.html",
+            "Kurabiyeyle tanışın"
+          ]
+        ],
+        "number": "01",
+        "image": "img/products/cookie-detail.webp",
+        "image_caption": "Hikâyesi olan bir lezzet.",
+        "related": [
+          "project-02.html",
+          "about.html",
+          "project-04.html"
+        ],
+        "gallery_editorial": [
+          "Bir lezzetin ardındaki hafıza.",
+          "Kapadokya’dan ilham alan bir hikâye, eve götürülen küçük bir hatıra.",
+          "project-02.html",
+          "Lezzeti keşfedin"
+        ]
+      },
+      "project-02.html": {
+        "label": "Bademli kurabiye",
+        "chapters": [
+          [
+            "#product-info",
+            "Ürünü tanıyın"
+          ],
+          [
+            "#ingredients",
+            "Numune içerikleri"
+          ],
+          [
+            "#production",
+            "Üretim anlayışı"
+          ],
+          [
+            "#product-questions",
+            "Merak edilenler"
+          ]
+        ],
+        "number": "02",
+        "image": "img/products/almond-cookies.webp",
+        "image_caption": "Bademle başlayan bir hatıra.",
+        "related": [
+          "project-01.html",
+          "about.html",
+          "project-04.html"
+        ],
+        "gallery_editorial": [
+          "Kutuda bir tat, yanında bir hikâye.",
+          "Kurabiyeyi, hatıra kutusunu ve sunum ayrıntılarını yakından keşfedin.",
+          "#product-info",
+          "İçeriklere göz atın"
+        ]
+      },
+      "project-03.html": {
+        "label": "Satış Noktaları",
+        "chapters": [
+          [
+            "#locations",
+            "Güncel durum"
+          ],
+          [
+            "#stockist-information",
+            "Satış ve iş birliği"
+          ],
+          [
+            "project-04.html",
+            "İş birliği"
+          ]
+        ],
+        "number": "06",
+        "image": "img/brand/floral-carton.webp",
+        "image_caption": "Hatıraların buluşacağı yerler.",
+        "related": [
+          "works.html",
+          "project-04.html",
+          "project-01.html"
+        ],
+        "gallery_editorial": [
+          "Yolunuz Kapadokya’ya düşerse.",
+          "Doğrulanmış mağaza ve adres bilgileri, satış başladığında bu sayfada paylaşılacak.",
+          "project-04.html",
+          "İş birliklerini keşfedin"
+        ]
+      },
+      "project-04.html": {
+        "label": "Kurumsal & Oteller",
+        "chapters": [
+          [
+            "#corporate",
+            "Kullanım fikirleri"
+          ],
+          [
+            "#partnership-process",
+            "İş birliği adımları"
+          ],
+          [
+            "contact.html#contact-form",
+            "İletişim önizlemesi"
+          ]
+        ],
+        "number": "05",
+        "image": "img/brand/copper-carton.webp",
+        "image_caption": "Kapadokya’yı paylaşmanın zarif bir yolu.",
+        "related": [
+          "project-02.html",
+          "contact.html",
+          "project-01.html"
+        ],
+        "gallery_editorial": [
+          "Bir armağanın anlattıkları.",
+          "Bir yerin hikâyesini misafirlerinize ve sevdiklerinize bir lezzetle taşıyın.",
+          "contact.html?inquiry=corporate#contact-form",
+          "Armağan fikrini paylaşın"
+        ]
+      },
+      "about.html": {
+        "label": "Hakkımızda",
+        "chapters": [
+          [
+            "#land-memory",
+            "Coğrafyanın hafızası"
+          ],
+          [
+            "#accordion",
+            "Badem ve paylaşma kültürü"
+          ],
+          [
+            "project-01.html#story",
+            "Markanın hikâyesi"
+          ]
+        ],
+        "number": "03",
+        "image": "img/brand/floral-tin.webp",
+        "image_caption": "Bir yerin ruhu, bir lezzetin içinde.",
+        "related": [
+          "project-01.html",
+          "project-02.html",
+          "works.html"
+        ]
+      },
+      "works.html": {
+        "label": "Ürünlerimiz",
+        "chapters": [
+          [
+            "#cookie-collection",
+            "Koleksiyonumuz"
+          ],
+          [
+            "project-02.html",
+            "Bademli kurabiye"
+          ],
+          [
+            "project-04.html",
+            "Armağan & Oteller"
+          ]
+        ],
+        "number": "04",
+        "image": "img/products/almond-cookies.webp",
+        "image_caption": "İlk lezzet. Kalıcı bir hikâye.",
+        "related": [
+          "project-02.html",
+          "project-01.html",
+          "project-04.html"
+        ]
+      },
+      "contact.html": {
+        "label": "İletişim",
+        "chapters": [
+          [
+            "#inquiry-guide",
+            "Talebinizi hazırlayın"
+          ],
+          [
+            "#contact-form",
+            "Önizleme formu"
+          ],
+          [
+            "project-04.html",
+            "Kurumsal & Oteller"
+          ]
+        ],
+        "number": "07",
+        "image": "img/brand/copper-carton.webp",
+        "image_caption": "Her güzel hikâye bir merhabayla başlar.",
+        "related": [
+          "project-02.html",
+          "project-04.html",
+          "project-01.html"
+        ]
+      }
+    },
+    "design": {
+      "origin": "Kapadokya",
+      "stamp": "Bir hatıra",
+      "eyebrow": "Lezzet · Coğrafya · Hatıra",
+      "related_heading": "Hikâyenin devamı",
+      "taste_heading": "Üç tat, tek bir hikâye.",
+      "taste_intro": "Reçetenin lezzet dünyasını tanıyın.",
+      "taste_notes": [
+        [
+          "Badem",
+          "Badem ve badem unu",
+          "Badem ve badem unu, kurabiyenin temel lezzetini oluşturur."
+        ],
+        [
+          "Tereyağı",
+          "Tereyağı lezzeti",
+          "Bademin yanında yumuşak bir tereyağı tadı."
+        ],
+        [
+          "Mahlep",
+          "Mahlep aroması",
+          "Anadolu mutfağından tanıdık, kendine özgü bir koku."
+        ]
+      ],
+      "gallery_label": "Ürün fotoğrafları",
+      "gallery_status": "Seçili görünüm",
+      "next_label": "Keşfedin",
+      "chapter_label": "Bölüm",
+      "product_intro": "Kapadokya’dan.\nSevdiklerinize.",
+      "comparison_title": "Numuneler arasındaki farklar",
+      "comparison_caption": "A ve B numunelerinin içerik özeti",
+      "comparison_labels": [
+        "Badem unu",
+        "Badem",
+        "Yağ bileşenleri"
+      ],
+      "comparison_note": "Bu tablo iki numunenin içerik listesinden hazırlanmıştır. Nihai ürün etiketi yerine geçmez."
+    }
+  },
+  "en": {
+    "home": "Home",
+    "contents_label": "Explore this page",
+    "faq_label": "A few things to know",
+    "process_label": "What to include in your enquiry",
+    "guide_label": "What would you like to share?",
+    "story_headings": {
+      "0": "The memory of a land",
+      "2": "A flavour inspired by tradition",
+      "4": "A journey remembered through taste",
+      "6": "A keepsake to bring home"
+    },
+    "product_facts": [
+      [
+        "Our first creation",
+        "Almond cookies"
+      ],
+      [
+        "Flavour story",
+        "Almonds · Butter · Mahleb"
+      ],
+      [
+        "Presentation idea",
+        "A keepsake tin for gifting"
+      ],
+      [
+        "Ingredient information",
+        "Samples A and B listed separately"
+      ]
+    ],
+    "production_steps": [
+      [
+        "Almonds",
+        "Almonds and almond flour are key ingredients."
+      ],
+      [
+        "Butter and mahleb",
+        "Butter and mahleb complement the almonds."
+      ],
+      [
+        "Ingredients",
+        "The ingredients for samples A and B are listed separately."
+      ]
+    ],
+    "product_faq": [
+      [
+        "What are samples A and B?",
+        "They are ingredient lists for two different recipes. Check the packaging for the ingredients of the product you purchase."
+      ],
+      [
+        "Which allergens are listed?",
+        "The sample recipes contain wheat (gluten), almonds, milk products and eggs. Check the product packaging for current information."
+      ],
+      [
+        "Can I order online?",
+        "Online ordering is not available yet. Stockists will be listed on this site once announced."
+      ]
+    ],
+    "corporate_uses": [
+      [
+        "Hotels",
+        "Enquiries about room welcomes, guest gifts and hotel retail.",
+        "contact.html?inquiry=hotel#contact-form",
+        "Hotel supply"
+      ],
+      [
+        "Corporate gifts",
+        "Gift enquiries for colleagues and business partners.",
+        "contact.html?inquiry=corporate#contact-form",
+        "Corporate gift enquiry"
+      ],
+      [
+        "Stores",
+        "Retail and product supply enquiries.",
+        "contact.html?inquiry=retail#contact-form",
+        "Become a stockist"
+      ]
+    ],
+    "corporate_process": [
+      [
+        "Intended use",
+        "Tell us whether your enquiry is for a hotel, corporate gift or store."
+      ],
+      [
+        "Quantity and date",
+        "Include your approximate quantity and required date."
+      ],
+      [
+        "Delivery location",
+        "Add the city or area for delivery."
+      ]
+    ],
+    "contact_guide": [
+      [
+        "About the cookie",
+        "Share your question about ingredients, the keepsake tin or where the cookie will be available."
+      ],
+      [
+        "For your business",
+        "Your type of business, intended use, approximate quantity and timing help describe what you have in mind."
+      ],
+      [
+        "For a thoughtful gift",
+        "Tell us who you would like to share a Cappadocia memory with, the occasion and the number of people."
+      ]
+    ],
+    "stockist_help": "Verified shop names, street addresses and directions links will be shared together, making it easier to plan your visit and find the cookie in one place.",
+    "stockist_partner": "Enquiries about offering our cookie in your store or hotel.",
+    "stockist_cta": "Explore retail partnerships",
+    "collection_note": "A story beginning with one flavour. Discover our almond cookie today; new creations will join this collection when they are ready.",
+    "story_quote": "Some journeys continue long after we return home.",
+    "corporate_quote": "A memory of Cappadocia.",
+    "inspiration_quote": "Sometimes a single taste brings a journey back.",
+    "photos": {
+      "almond-cookies.webp": "Almond cookies · sample photograph",
+      "cookie-detail.webp": "A closer look at the texture.",
+      "cookie-tin.webp": "A tin presentation for a memory of a journey.",
+      "cookie-box.webp": "A box made for sharing.",
+      "gift-box.webp": "The small details of a thoughtful gift.",
+      "floral-tin.webp": "Floral tin design",
+      "copper-tin.webp": "Copper tin design",
+      "floral-carton.webp": "Floral carton design",
+      "copper-carton.webp": "Copper carton design",
+      "floral-lid.webp": "Lid design"
+    },
+    "pages": {
+      "project-01.html": {
+        "label": "Our Story",
+        "chapters": [
+          [
+            "#full-story",
+            "Read the story"
+          ],
+          [
+            "#memory",
+            "Discover the keepsake"
+          ],
+          [
+            "project-02.html",
+            "Meet the cookie"
+          ]
+        ],
+        "number": "01",
+        "image": "img/products/cookie-detail.webp",
+        "image_caption": "A flavour with a story.",
+        "related": [
+          "project-02.html",
+          "about.html",
+          "project-04.html"
+        ],
+        "gallery_editorial": [
+          "The memory behind a flavour.",
+          "A story inspired by Cappadocia, a small keepsake to carry home.",
+          "project-02.html",
+          "Discover the flavour"
+        ]
+      },
+      "project-02.html": {
+        "label": "Almond cookies",
+        "chapters": [
+          [
+            "#product-info",
+            "The cookie"
+          ],
+          [
+            "#ingredients",
+            "Sample ingredients"
+          ],
+          [
+            "#production",
+            "Our approach"
+          ],
+          [
+            "#product-questions",
+            "A few questions"
+          ]
+        ],
+        "number": "02",
+        "image": "img/products/almond-cookies.webp",
+        "image_caption": "A memory beginning with almonds.",
+        "related": [
+          "project-01.html",
+          "about.html",
+          "project-04.html"
+        ],
+        "gallery_editorial": [
+          "A taste in the tin. A story to take home.",
+          "Take a closer look at the cookie, the keepsake tin and the details of its presentation.",
+          "#product-info",
+          "Explore the ingredients"
+        ]
+      },
+      "project-03.html": {
+        "label": "Stockists",
+        "chapters": [
+          [
+            "#locations",
+            "Current status"
+          ],
+          [
+            "#stockist-information",
+            "Sales and partnerships"
+          ],
+          [
+            "project-04.html",
+            "Partnerships"
+          ]
+        ],
+        "number": "06",
+        "image": "img/brand/floral-carton.webp",
+        "image_caption": "Places where memories will meet.",
+        "related": [
+          "works.html",
+          "project-04.html",
+          "project-01.html"
+        ],
+        "gallery_editorial": [
+          "When your journey brings you here.",
+          "Verified shop names and addresses will be shared on this page when sales begin.",
+          "project-04.html",
+          "Discover partnerships"
+        ]
+      },
+      "project-04.html": {
+        "label": "Corporate & Hotels",
+        "chapters": [
+          [
+            "#corporate",
+            "Ideas for sharing"
+          ],
+          [
+            "#partnership-process",
+            "The next steps"
+          ],
+          [
+            "contact.html#contact-form",
+            "Inquiry preview"
+          ]
+        ],
+        "number": "05",
+        "image": "img/brand/copper-carton.webp",
+        "image_caption": "A thoughtful way to share Cappadocia.",
+        "related": [
+          "project-02.html",
+          "contact.html",
+          "project-01.html"
+        ],
+        "gallery_editorial": [
+          "The story a gift can tell.",
+          "Carry the story of a place to your guests and the people you love through a flavour.",
+          "contact.html?inquiry=corporate#contact-form",
+          "Share your gifting idea"
+        ]
+      },
+      "about.html": {
+        "label": "About Us",
+        "chapters": [
+          [
+            "#land-memory",
+            "The memory of a land"
+          ],
+          [
+            "#accordion",
+            "Almonds and shared tables"
+          ],
+          [
+            "project-01.html#story",
+            "The brand story"
+          ]
+        ],
+        "number": "03",
+        "image": "img/brand/floral-tin.webp",
+        "image_caption": "The spirit of a place, held in a flavour.",
+        "related": [
+          "project-01.html",
+          "project-02.html",
+          "works.html"
+        ]
+      },
+      "works.html": {
+        "label": "Our Cookies",
+        "chapters": [
+          [
+            "#cookie-collection",
+            "Our collection"
+          ],
+          [
+            "project-02.html",
+            "Almond cookies"
+          ],
+          [
+            "project-04.html",
+            "Gifting & Hotels"
+          ]
+        ],
+        "number": "04",
+        "image": "img/products/almond-cookies.webp",
+        "image_caption": "The first flavour. A lasting story.",
+        "related": [
+          "project-02.html",
+          "project-01.html",
+          "project-04.html"
+        ]
+      },
+      "contact.html": {
+        "label": "Contact",
+        "chapters": [
+          [
+            "#inquiry-guide",
+            "Prepare your inquiry"
+          ],
+          [
+            "#contact-form",
+            "The preview form"
+          ],
+          [
+            "project-04.html",
+            "Corporate & Hotels"
+          ]
+        ],
+        "number": "07",
+        "image": "img/brand/copper-carton.webp",
+        "image_caption": "Every good story begins with a hello.",
+        "related": [
+          "project-02.html",
+          "project-04.html",
+          "project-01.html"
+        ]
+      }
+    },
+    "design": {
+      "origin": "Cappadocia",
+      "stamp": "A keepsake",
+      "eyebrow": "Flavour · Place · Memory",
+      "related_heading": "There is more to discover",
+      "taste_heading": "Three flavours. One story.",
+      "taste_intro": "Explore the flavours behind the recipe.",
+      "taste_notes": [
+        [
+          "Almonds",
+          "Almonds and almond flour",
+          "Almonds and almond flour give the cookie its main flavour."
+        ],
+        [
+          "Butter",
+          "Butter flavour",
+          "A soft butter flavour alongside the almonds."
+        ],
+        [
+          "Mahleb",
+          "Mahleb aroma",
+          "A distinctive aroma familiar in Anatolian cooking."
+        ]
+      ],
+      "gallery_label": "Cookie photographs",
+      "gallery_status": "Selected view",
+      "next_label": "Discover",
+      "chapter_label": "Chapter",
+      "product_intro": "From Cappadocia.\nFor those you love.",
+      "comparison_title": "Compare the two samples",
+      "comparison_caption": "Ingredient summary for samples A and B",
+      "comparison_labels": [
+        "Almond flour",
+        "Almonds",
+        "Fat ingredients"
+      ],
+      "comparison_note": "This table summarises the two sample ingredient lists. It does not replace the final product label."
+    }
+  }
+}

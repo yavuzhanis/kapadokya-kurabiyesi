@@ -1,0 +1,291 @@
+{
+  "map": {
+    "center": [
+      38.665,
+      34.85
+    ],
+    "zoom": 11,
+    "tile_url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "show_preview_when_empty": false
+  },
+  "locations": [
+    {
+      "id": "demo-goreme",
+      "district": "Göreme",
+      "category": "retail",
+      "coordinates": [
+        38.6431,
+        34.8285
+      ],
+      "image": "img/brand/floral-carton.webp",
+      "demo": true,
+      "published": true,
+      "sort_order": 1,
+      "hours": {
+        "tr": "09.00 – 19.00 · örnek saatler",
+        "en": "09:00 – 19:00 · sample hours"
+      },
+      "translations": {
+        "tr": {
+          "name": "Göreme Lezzet Durağı",
+          "address": "Göreme merkez, Nevşehir",
+          "description": "Kapadokya’dan hatıralar ve bademli kurabiye.",
+          "image_alt": "Kutu tasarımı"
+        },
+        "en": {
+          "name": "Göreme Taste House",
+          "address": "Göreme town centre, Nevşehir",
+          "description": "Keepsakes from Cappadocia and almond cookies.",
+          "image_alt": "Packaging design"
+        }
+      }
+    },
+    {
+      "id": "demo-uchisar",
+      "district": "Uçhisar",
+      "category": "hotel",
+      "coordinates": [
+        38.63,
+        34.8058
+      ],
+      "image": "img/brand/floral-tin.webp",
+      "demo": true,
+      "published": true,
+      "sort_order": 2,
+      "hours": {
+        "tr": "09.00 – 19.00 · örnek saatler",
+        "en": "09:00 – 19:00 · sample hours"
+      },
+      "translations": {
+        "tr": {
+          "name": "Uçhisar Taş Konak",
+          "address": "Uçhisar merkez, Nevşehir",
+          "description": "Otel karşılama ve hediye noktası.",
+          "image_alt": "Kutu tasarımı"
+        },
+        "en": {
+          "name": "Uçhisar Stone House",
+          "address": "Uçhisar town centre, Nevşehir",
+          "description": "Guest welcome and gift point.",
+          "image_alt": "Packaging design"
+        }
+      }
+    },
+    {
+      "id": "demo-urgup",
+      "district": "Ürgüp",
+      "category": "retail",
+      "coordinates": [
+        38.6314,
+        34.9114
+      ],
+      "image": "img/brand/copper-tin.webp",
+      "demo": true,
+      "published": true,
+      "sort_order": 3,
+      "hours": {
+        "tr": "09.00 – 19.00 · örnek saatler",
+        "en": "09:00 – 19:00 · sample hours"
+      },
+      "translations": {
+        "tr": {
+          "name": "Ürgüp Hatıra Evi",
+          "address": "Ürgüp merkez, Nevşehir",
+          "description": "Kapadokya’dan hatıralar ve bademli kurabiye.",
+          "image_alt": "Kutu tasarımı"
+        },
+        "en": {
+          "name": "Ürgüp Keepsake House",
+          "address": "Ürgüp town centre, Nevşehir",
+          "description": "Keepsakes from Cappadocia and almond cookies.",
+          "image_alt": "Packaging design"
+        }
+      }
+    },
+    {
+      "id": "demo-avanos",
+      "district": "Avanos",
+      "category": "culture",
+      "coordinates": [
+        38.7156,
+        34.8463
+      ],
+      "image": "img/brand/copper-carton.webp",
+      "demo": true,
+      "published": true,
+      "sort_order": 4,
+      "hours": {
+        "tr": "09.00 – 19.00 · örnek saatler",
+        "en": "09:00 – 19:00 · sample hours"
+      },
+      "translations": {
+        "tr": {
+          "name": "Avanos Sanat & Tat",
+          "address": "Avanos merkez, Nevşehir",
+          "description": "Kapadokya’dan hatıralar ve bademli kurabiye.",
+          "image_alt": "Kutu tasarımı"
+        },
+        "en": {
+          "name": "Avanos Art & Taste",
+          "address": "Avanos town centre, Nevşehir",
+          "description": "Keepsakes from Cappadocia and almond cookies.",
+          "image_alt": "Packaging design"
+        }
+      }
+    }
+  ],
+  "preview_locations": [
+    {
+      "id": "preview-goreme",
+      "district": "Göreme",
+      "category": "retail",
+      "coordinates": [
+        38.6431,
+        34.8285
+      ],
+      "image": "img/brand/floral-carton.webp",
+      "preview": true,
+      "translations": {
+        "tr": {
+          "name": "Göreme",
+          "address": "Göreme merkez, Nevşehir · örnek konum",
+          "description": "Göreme bölgesini gösteren örnek konum. Satış noktası bilgileri henüz açıklanmadı.",
+          "image_alt": "Kutu tasarımı"
+        },
+        "en": {
+          "name": "Göreme",
+          "address": "Göreme town centre, Nevşehir · sample location",
+          "description": "A sample location showing the Göreme area. Stockists have not been announced yet.",
+          "image_alt": "Packaging design"
+        }
+      }
+    },
+    {
+      "id": "preview-uchisar",
+      "district": "Uçhisar",
+      "category": "hotel",
+      "coordinates": [
+        38.63,
+        34.8058
+      ],
+      "image": "img/brand/floral-tin.webp",
+      "preview": true,
+      "translations": {
+        "tr": {
+          "name": "Uçhisar",
+          "address": "Uçhisar merkez, Nevşehir · örnek konum",
+          "description": "Uçhisar bölgesini gösteren örnek konum. Satış noktası bilgileri henüz açıklanmadı.",
+          "image_alt": "Kutu tasarımı"
+        },
+        "en": {
+          "name": "Uçhisar",
+          "address": "Uçhisar town centre, Nevşehir · sample location",
+          "description": "A sample location showing the Uçhisar area. Stockists have not been announced yet.",
+          "image_alt": "Packaging design"
+        }
+      }
+    },
+    {
+      "id": "preview-urgup",
+      "district": "Ürgüp",
+      "category": "retail",
+      "coordinates": [
+        38.6314,
+        34.9114
+      ],
+      "image": "img/brand/copper-tin.webp",
+      "preview": true,
+      "translations": {
+        "tr": {
+          "name": "Ürgüp",
+          "address": "Ürgüp merkez, Nevşehir · örnek konum",
+          "description": "Ürgüp bölgesini gösteren örnek konum. Satış noktası bilgileri henüz açıklanmadı.",
+          "image_alt": "Kutu tasarımı"
+        },
+        "en": {
+          "name": "Ürgüp",
+          "address": "Ürgüp town centre, Nevşehir · sample location",
+          "description": "A sample location showing the Ürgüp area. Stockists have not been announced yet.",
+          "image_alt": "Packaging design"
+        }
+      }
+    },
+    {
+      "id": "preview-avanos",
+      "district": "Avanos",
+      "category": "culture",
+      "coordinates": [
+        38.7156,
+        34.8463
+      ],
+      "image": "img/brand/copper-carton.webp",
+      "preview": true,
+      "translations": {
+        "tr": {
+          "name": "Avanos",
+          "address": "Avanos merkez, Nevşehir · örnek konum",
+          "description": "Avanos bölgesini gösteren örnek konum. Satış noktası bilgileri henüz açıklanmadı.",
+          "image_alt": "Kutu tasarımı"
+        },
+        "en": {
+          "name": "Avanos",
+          "address": "Avanos town centre, Nevşehir · sample location",
+          "description": "A sample location showing the Avanos area. Stockists have not been announced yet.",
+          "image_alt": "Packaging design"
+        }
+      }
+    }
+  ],
+  "partners": [],
+  "partner_groups": [
+    {
+      "id": "affiliate",
+      "icon": "roots",
+      "translations": {
+        "tr": {
+          "title": "İştiraklarımız",
+          "subtitle": "Ortak projeler",
+          "description": "İştirak ve ortak proje bilgileri."
+        },
+        "en": {
+          "title": "Our affiliates",
+          "subtitle": "Joint projects",
+          "description": "Information about affiliates and joint projects."
+        }
+      }
+    },
+    {
+      "id": "supporter",
+      "icon": "heritage",
+      "translations": {
+        "tr": {
+          "title": "Destek verenler",
+          "subtitle": "Kurumsal destek",
+          "description": "Destek veren kurumlar ve katkıları."
+        },
+        "en": {
+          "title": "Our supporters",
+          "subtitle": "Organisational support",
+          "description": "Supporting organisations and their contributions."
+        }
+      }
+    },
+    {
+      "id": "experience",
+      "icon": "welcome",
+      "translations": {
+        "tr": {
+          "title": "Deneyim ortakları",
+          "subtitle": "Oteller ve mağazalar",
+          "description": "Otel tedariki ve perakende satış iş birlikleri."
+        },
+        "en": {
+          "title": "Experience partners",
+          "subtitle": "Hotels and stores",
+          "description": "Hotel supply and retail partnerships."
+        }
+      }
+    }
+  ],
+  "schema_version": 1
+}

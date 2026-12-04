@@ -1,0 +1,161 @@
+/* The original editorial experience, with a distinct entrance and destination. */
+.experience-home .header nav { font-size: 14px; gap: clamp(12px, 1.2vw, 20px); }
+.experience-home .intro-curtain { background: radial-gradient(ellipse at 50% 64%, #fbf7f0 0, #f2ebdf 63%); }
+.experience-home .intro-provenance { position: absolute; top: 24px; left: var(--pad); right: var(--pad); font-size: 14px; letter-spacing: .15em; text-transform: uppercase; text-align: center; color: var(--muted-dark); }
+.experience-home .intro-wordmark { font-family: "Mazzard", "Mazzard H", "Mazzard M", "Mazzard L", var(--sans); font-weight: 400; font-variation-settings: normal; z-index: 0; top: 50%; transform: translateY(calc(-50% + var(--intro-title-y, 0px))); flex-direction: column; gap: .04em; font-size: clamp(70px, 11.6vw, 186px); line-height: .9; letter-spacing: -.055em; }
+html[lang="tr"] .experience-home .intro-wordmark { font-size: clamp(70px, 11.6vw, 186px); }
+.experience-home .intro-wordmark span:last-child { font-size: .96em; }
+.experience-home .intro-media { z-index: 2; top: 50%; width: min(122vw, 1750px); }
+.experience-home .intro-media.has-cutout { mix-blend-mode: normal; }
+.experience-home .intro-copy { z-index: 3; }
+.experience-home .intro-provenance { z-index: 1; }
+.intro-cutout { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0; }
+.intro-visual.has-cutout .intro-cutout { opacity: 1; }
+.intro-visual.has-cutout .intro-poster,
+.intro-visual.has-cutout .intro-video { visibility: hidden; }
+.experience-home .intro-copy h2 { font-size: clamp(50px, 7vw, 106px); max-width: 12ch; }
+.experience-home .intro-copy .pill { min-height: 48px; font-size: 14px; padding-inline: 28px; }
+.experience-home .intro-bottom { grid-template-columns: 1fr auto 1fr; }
+
+.arrival-hero { position: relative; isolation: isolate; color: var(--surface); background: #38362b; overflow: hidden; scroll-margin-top: 66px; }
+.arrival-landscape { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; z-index: -3; }
+.arrival-overlay { position: absolute; inset: 0; z-index: -2; background: linear-gradient(90deg, rgba(24,21,16,.84), rgba(24,21,16,.5) 54%, rgba(24,21,16,.24)), linear-gradient(0deg, rgba(24,21,16,.58), transparent 55%); }
+.arrival-content { min-height: min(940px, 95svh); padding-top: clamp(70px, 7vw, 108px); padding-bottom: 130px; display: grid; grid-template-columns: 1.25fr .9fr; gap: clamp(36px, 7vw, 110px); align-items: center; }
+.arrival-copy { min-width: 0; }
+.arrival-copy .kicker { color: #f1c29b; font-size: 14px; letter-spacing: .13em; margin-bottom: 28px; }
+.arrival-copy h2 { font-size: clamp(68px, 7.6vw, 116px); line-height: 1.02; letter-spacing: -.045em; text-wrap: balance; }
+.arrival-copy h2 em { color: #f0c49f; }
+.arrival-copy p { font-size: 17px; line-height: 1.8; color: #f1e8dc; max-width: 42ch; margin-top: 26px; }
+.arrival-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 22px 28px; margin-top: 32px; }
+.arrival-actions .pill { background: var(--surface); border-color: var(--surface); color: var(--ink); min-height: 48px; font-size: 14px; }
+.arrival-actions .pill:hover { background: var(--peach); border-color: var(--peach); }
+.arrival-link { font-size: 14px; line-height: 1.6; padding-bottom: 4px; border-bottom: 1px solid #d6b99d; }
+.arrival-product { position: relative; margin: 0; background: var(--surface); box-shadow: 0 28px 80px #0006; transform: translateY(15px); }
+.arrival-product:before { content: ''; position: absolute; inset: -14px; border: 1px solid #f2ebdf66; pointer-events: none; }
+.arrival-product > img { aspect-ratio: 5 / 4; object-fit: cover; }
+.arrival-product figcaption { padding: 22px 24px; color: var(--ink-soft); display: grid; gap: 4px; }
+.arrival-product strong { font-family: var(--serif); font-size: 28px; font-weight: 400; line-height: 1.2; }
+.arrival-product figcaption > span { font-size: 14px; color: var(--muted-dark); }
+.arrival-baseline { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; padding-block: 22px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid #f2ebdf44; color: #e5d5c3; font-size: 14px; }
+.arrival-baseline a { border-bottom: 1px solid #bba58f; }
+
+.experience-home .section-heading .kicker { font-size: 14px; }
+.experience-home .section-heading h2 { font-size: clamp(46px, 5.5vw, 82px); line-height: 1.05; }
+.experience-home .section-heading p { font-family: var(--sans); font-size: 16px; line-height: 1.8; font-style: normal; }
+.journey-section { padding-block: clamp(68px, 8vw, 120px); background: var(--paper); }
+.journey-section .section-heading { display: grid; grid-template-columns: 1.2fr .8fr; gap: 18px 8vw; align-items: end; margin-bottom: 42px; }
+.journey-section .section-heading .kicker { grid-column: 1 / -1; }
+.journey-section .section-heading p { max-width: 40ch; padding-bottom: 6px; }
+.experience-home .journey-guide,
+.experience-home .journey-meter { display: none; }
+.experience-home .classics-controls .journey-meter { display: block; }
+.journey-section .tabs { margin-bottom: 28px; }
+.journey-section .tabs button { padding: 20px 22px; font-size: clamp(22px, 2.4vw, 34px); }
+.journey-section .tabs button[aria-selected="true"] { background: var(--ink-soft); color: var(--surface); }
+.journey-section .step-panel { grid-template-columns: 1.1fr .9fr; gap: clamp(32px, 7vw, 112px); }
+.journey-section .step-photo { height: clamp(330px, 36vw, 510px); background: #e9dfd0; }
+.journey-section .step-photo-0 img { object-fit: cover; }
+.journey-section .step-photo-1 img { width: 75%; margin-inline: auto; }
+.journey-section .step-photo-2 { background: var(--paper); }
+.journey-section .step-photo-2 img { mix-blend-mode: multiply; }
+.journey-section .step-photo-3 { padding: 26px; }
+.journey-section .step-text { gap: 22px; }
+.journey-section .step-text > .kicker { font-size: 14px; }
+.journey-section .step-text h3 { font-size: clamp(52px, 5.7vw, 86px); }
+.journey-section .step-text p { max-width: 37ch; font-family: var(--sans); font-style: normal; font-size: 17px; line-height: 1.8; color: var(--muted-dark); }
+.journey-section .step-text .link { font-size: 14px; }
+
+.collection-section { padding-block: clamp(68px, 8vw, 112px); background: #e6b48e; border-block: 1px solid #cc9773; }
+.collection-section .section-heading { max-width: 860px; }
+.collection-section .section-heading .kicker { color: #6c321f; }
+.collection-section .section-heading h2 em { color: #71311e; }
+.collection-section .section-heading p { max-width: 48ch; color: #593c2c; }
+.collection-section .product-card { border: 0; padding: 0 0 24px; background: var(--surface); border-radius: 0; }
+.collection-section .photo { background: #e8d9c4; }
+.experience-home .classics-track .photo img { aspect-ratio: 5 / 4; object-fit: cover; }
+.collection-section .card-label { padding: 24px 24px 0; font-size: 30px; }
+.collection-section .product-card > p { padding: 10px 24px 0; font-size: 14px; line-height: 1.6; color: var(--muted-dark); }
+.collection-section .product-card:hover .card-label { color: var(--rust); }
+.collection-section .classics-controls { margin-top: 28px; }
+.collection-section .classics-controls button { width: auto; min-width: 82px; padding: 9px 18px; font-size: 14px; background: transparent; border-color: #8e5c3f; }
+.collection-section .classics-controls button:hover { background: var(--ink-soft); }
+.collection-section .classics-counter { font-size: 14px; color: var(--ink-soft); }
+.collection-section .journey-meter { background: #ba8360; }
+.collection-section .journey-meter i { background: var(--ink-soft); }
+
+.gift-band { position: relative; isolation: isolate; min-height: 620px; overflow: hidden; display: flex; align-items: center; color: var(--surface); background: var(--ink-soft); }
+.gift-background { position: absolute; inset: 0; z-index: -3; width: 100%; height: 100%; object-fit: cover; object-position: 70% 55%; }
+.gift-shade { position: absolute; inset: 0; z-index: -2; background: linear-gradient(90deg, #21150ff2, #21150fc4 44%, #21150f18 100%); }
+.gift-band > .wrap { width: 100%; padding-block: 84px; }
+.gift-content { max-width: 760px; }
+.gift-content .kicker { font-size: 14px; color: var(--peach); margin-bottom: 24px; }
+.gift-content h2 { font-size: clamp(48px, 6.7vw, 98px); line-height: 1.05; }
+.gift-content h2 em { color: #e8b995; }
+.gift-content p { margin-top: 24px; max-width: 44ch; font-size: 17px; line-height: 1.8; color: #eaded0; }
+.gift-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.gift-links a { padding: 11px 22px; border: 1px solid #e3c8ae99; border-radius: 99px; font-size: 14px; transition: background .25s, color .25s; }
+.gift-links a:hover { color: var(--ink); background: var(--surface); }
+
+.experience-home footer { padding-top: 84px; }
+.experience-home .footer-top .kicker,
+.experience-home .footer-top strong { font-size: 14px; color: var(--peach); }
+.experience-home .footer-top a,
+.experience-home .footer-top p { font-size: 14px; line-height: 1.8; }
+.experience-home .footer-word { color: #b97b56; margin-top: 70px; }
+.experience-home .footline { font-size: 14px; color: #bca58e; }
+
+@media (max-width: 1050px) {
+ .arrival-content { gap: 40px; padding-top: 75px; padding-bottom: 110px; min-height: 760px; }
+ .arrival-copy h2 { font-size: clamp(64px, 8vw, 94px); }
+ .arrival-product figcaption { padding: 18px; }
+ .arrival-product strong { font-size: 25px; }
+ .journey-section .step-panel { gap: 40px; }
+}
+@media (max-width: 760px) {
+ .experience-home .intro-provenance { top: 22px; font-size: 14px; }
+ .experience-home .intro-wordmark,
+ html[lang="tr"] .experience-home .intro-wordmark { top: 50%; font-size: 14.2vw; line-height: .86; }
+ .experience-home .intro-media { top: 50%; width: 185vw; }
+ .experience-home .intro-bottom { grid-template-columns: 1fr; justify-items: center; bottom: 24px; }
+ .experience-home .intro-note { display: none; }
+ .experience-home .intro-hint { text-align: center; font-size: 14px; }
+ .arrival-content { grid-template-columns: 1fr; padding-top: 64px; padding-bottom: 100px; gap: 42px; }
+ .arrival-copy h2 { font-size: clamp(58px, 11vw, 86px); }
+ .arrival-copy .kicker { margin-bottom: 22px; }
+ .arrival-copy p { max-width: 42ch; font-size: 16px; }
+ .arrival-product { max-width: 470px; width: 90%; margin-inline: auto; transform: none; }
+ .arrival-product:before { inset: -10px; }
+ .arrival-product figcaption { padding: 18px 20px; }
+ .arrival-baseline { padding-block: 18px; font-size: 14px; }
+ .arrival-baseline > span:last-child { display: none; }
+ .arrival-baseline > span:first-child { max-width: 50%; }
+ .arrival-baseline > a { text-align: right; }
+ .journey-section .section-heading { grid-template-columns: 1fr; gap: 16px; }
+ .journey-section .section-heading .kicker { grid-column: auto; }
+ .experience-home .section-heading h2 { font-size: clamp(42px, 7.5vw, 62px); }
+ .journey-section .tabs button { padding: 16px 6px; font-size: 20px; text-align: center; }
+ .journey-section .step-panel { grid-template-columns: 1fr; gap: 28px; }
+ .journey-section .step-photo { height: 320px; }
+ .journey-section .step-text { gap: 16px; }
+ .journey-section .step-text h3 { font-size: 48px; }
+ .journey-section .step-text p { font-size: 16px; max-width: none; }
+ .collection-section .card-label { padding: 20px 18px 0; font-size: 26px; }
+ .collection-section .product-card > p { padding-inline: 18px; }
+ .experience-home .classics-track .product-card { flex-basis: 84%; }
+ .gift-band { min-height: 580px; }
+ .gift-band > .wrap { padding-block: 68px; }
+ .gift-shade { background: linear-gradient(90deg, #21150fed, #21150fa6); }
+ .gift-content h2 { font-size: clamp(45px, 8.8vw, 66px); }
+ .gift-content p { font-size: 16px; }
+ .gift-links { gap: 10px; }
+ .gift-links a { padding: 10px 16px; }
+ .experience-home .footer-top { grid-template-columns: 1fr 1fr; }
+ .experience-home .footer-top > div:first-child { grid-column: 1 / -1; }
+ .experience-home .footer-word { font-size: 10vw; line-height: 1; margin-top: 48px; }
+ .experience-home .footline { flex-direction: column; gap: 6px; }
+}
+@media (max-height: 650px) and (min-width: 761px) {
+ .experience-home .intro-wordmark,
+ html[lang="tr"] .experience-home .intro-wordmark { top: 50%; font-size: min(10vw, 18vh); }
+ .experience-home .intro-media { top: 50%; width: min(100vw, 145vh); }
+}

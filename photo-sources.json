@@ -1,0 +1,50 @@
+{
+  "17800719": {
+    "source": "https://www.pexels.com/photo/17800719/",
+    "description": "Beyzanur K. – Cappadocia",
+    "image": "https://images.pexels.com/photos/17800719/pexels-photo-17800719.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "local": "img/cappadocia/valley.webp",
+    "mobile": "img/cappadocia/valley-800.webp",
+    "verified": "Downloaded and visually inspected: Cappadocia landscape, no product depiction."
+  },
+  "33756109": {
+    "source": "https://www.pexels.com/photo/33756109/",
+    "description": "Cookie presentation",
+    "image": "https://images.pexels.com/photos/33756109/pexels-photo-33756109.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "local": "img/products/almond-cookies.webp",
+    "mobile": "img/products/almond-cookies-800.webp",
+    "verified": "Downloaded and visually inspected. Restored sample image at user request."
+  },
+  "33756112": {
+    "source": "https://www.pexels.com/photo/33756112/",
+    "description": "Cookie texture and presentation",
+    "image": "https://images.pexels.com/photos/33756112/pexels-photo-33756112.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "local": "img/products/cookie-detail.webp",
+    "mobile": "img/products/cookie-detail-800.webp",
+    "verified": "Downloaded and visually inspected. Restored sample image at user request."
+  },
+  "921715": {
+    "source": "https://www.pexels.com/photo/921715/",
+    "description": "Open metal biscuit tin",
+    "image": "https://images.pexels.com/photos/921715/pexels-photo-921715.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "local": "img/products/cookie-tin.webp",
+    "mobile": "img/products/cookie-tin-800.webp",
+    "verified": "Downloaded and visually inspected. Restored sample image at user request."
+  },
+  "317969": {
+    "source": "https://www.pexels.com/photo/317969/",
+    "description": "Biscuits inside a tin",
+    "image": "https://images.pexels.com/photos/317969/pexels-photo-317969.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "local": "img/products/cookie-box.webp",
+    "mobile": "img/products/cookie-box-800.webp",
+    "verified": "Downloaded and visually inspected. Restored sample image at user request."
+  },
+  "31746088": {
+    "source": "https://www.pexels.com/photo/31746088/",
+    "description": "Gift box and sweet treats",
+    "image": "https://images.pexels.com/photos/31746088/pexels-photo-31746088.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "local": "img/products/gift-box.webp",
+    "mobile": "img/products/gift-box-800.webp",
+    "verified": "Downloaded and visually inspected. Restored sample image at user request."
+  }
+}

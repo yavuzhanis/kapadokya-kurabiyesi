@@ -1,0 +1,14 @@
+.DS_Store
+._*
+.env
+.env.*
+!.env.example
+node_modules/
+_site/
+dist/
+__pycache__/
+*.py[cod]
+.openai/
+.codex/
+.agents/
+.aws/

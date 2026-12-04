@@ -1,0 +1,490 @@
+/* Standalone motion layer: no CDN, no Framer runtime. */
+:root {
+  --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --pin-top: 88px;
+}
+
+.motion-progress {
+  position: fixed;
+  z-index: 30;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+}
+
+.motion-ready .wordmark span {
+  overflow: hidden;
+  padding: 0.05em 0.015em 0.09em;
+  line-height: 0.9;
+  display: block;
+}
+
+.motion-ready .wordmark .word-inner {
+  display: block;
+  overflow: visible;
+  font: inherit;
+  letter-spacing: inherit;
+  will-change: transform;
+  animation: word-arrive 1.15s var(--motion-ease) both;
+}
+
+.motion-ready .wordmark span:nth-child(2) .word-inner {
+  animation-delay: 0.13s;
+}
+
+@keyframes word-arrive {
+  from {
+    transform: translateY(115%);
+    opacity: 0.2;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* The video stage stays pinned while the product gives way to the claim. */
+.intro-ready .hero-runway { height: 205svh; }
+.intro-ready .intro-curtain {
+  position: sticky;
+  top: var(--intro-header-height, 66px);
+}
+.intro-ready .intro-wordmark { will-change: transform, opacity; }
+.intro-ready .intro-media { will-change: transform, opacity; }
+
+.motion-ready .hero-main img,
+.motion-ready .hero-small img {
+  transform: translate3d(0, var(--hero-shift, 0px), 0) scale(1.1);
+  will-change: transform;
+}
+
+.motion-ready .hero-sub {
+  animation: copy-arrive 1s 0.45s var(--motion-ease) both;
+}
+
+@keyframes copy-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.motion-ready .motion-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s var(--motion-ease), transform 0.8s var(--motion-ease);
+  transition-delay: var(--delay, 0ms);
+}
+
+.motion-ready .motion-reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+.motion-ready .motion-photo {
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 1s var(--motion-ease);
+  transition-delay: var(--delay, 0ms);
+}
+
+.motion-ready .motion-photo.is-in {
+  clip-path: inset(0);
+}
+
+.journey-stage {
+  position: relative;
+}
+
+.journey-sticky {
+  background: inherit;
+}
+
+.section-dark .journey-sticky {
+  background: var(--dark);
+}
+
+.journey-meter {
+  height: 3px;
+  background: var(--line);
+  margin: 0 0 16px;
+  overflow: hidden;
+  border-radius: 99px;
+}
+
+.section-dark .journey-meter {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.journey-meter > i {
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: var(--accent);
+  transform-origin: left;
+  transform: scaleX(var(--journey-progress, 0.25));
+  transition: transform 0.18s linear;
+}
+
+.section-dark .journey-meter > i {
+  background: var(--peach);
+}
+
+.journey-guide {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  margin: 0 0 10px;
+  color: var(--muted);
+}
+
+.section-dark .journey-guide {
+  color: rgba(242, 235, 223, 0.68);
+}
+
+.journey-guide b {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.section-dark .journey-guide b {
+  color: var(--peach);
+}
+
+.motion-ready .tabs button {
+  transition: color 0.35s, background 0.35s;
+  position: relative;
+}
+
+.motion-ready .tabs button:hover {
+  background: var(--beige);
+}
+
+.motion-ready .section-dark .tabs button:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--surface);
+}
+
+.motion-ready .tabs button[aria-selected="true"] {
+  background: var(--ink-soft);
+  color: var(--surface);
+}
+
+.motion-ready .section-dark .tabs button[aria-selected="true"] {
+  background: var(--rust);
+  color: var(--surface);
+}
+
+.motion-ready .step-panel:not([hidden]) .step-photo img {
+  animation: step-image 0.85s var(--motion-ease) both;
+}
+
+.motion-ready .step-panel:not([hidden]) .step-text > * {
+  animation: copy-arrive 0.65s var(--motion-ease) both;
+}
+
+.motion-ready .step-panel:not([hidden]) .step-text > *:nth-child(2) {
+  animation-delay: 0.08s;
+}
+
+.motion-ready .step-panel:not([hidden]) .step-text > *:nth-child(3) {
+  animation-delay: 0.16s;
+}
+
+.motion-ready .step-panel:not([hidden]) .step-text > *:nth-child(4) {
+  animation-delay: 0.24s;
+}
+
+@keyframes step-image {
+  from {
+    opacity: 0.15;
+    transform: scale(1.1) translateX(2%);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.motion-ready .step-panel .step-photo {
+  background: var(--beige);
+}
+
+.motion-ready .section-dark .step-panel .step-photo {
+  background: #2a1d16;
+}
+
+.motion-ready .step-panel:first-of-type img {
+  object-fit: cover;
+}
+
+.motion-ready .printed-menu > a {
+  transition: background 0.35s, padding 0.35s;
+  position: relative;
+}
+
+.motion-ready .printed-menu > a:hover,
+.motion-ready .printed-menu > a:focus-visible {
+  background: var(--paper);
+  padding-inline: 14px;
+}
+
+.motion-ready .printed-menu > a > span:last-child {
+  transition: transform 0.35s var(--motion-ease);
+}
+
+.motion-ready .printed-menu > a:hover > span:last-child {
+  transform: translate(4px, -4px);
+}
+
+.menu-preview {
+  position: fixed;
+  z-index: 35;
+  width: clamp(170px, 22vw, 310px);
+  aspect-ratio: 1.15;
+  pointer-events: none;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 8px;
+  box-shadow: 0 18px 44px rgba(28, 19, 14, 0.18);
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.88);
+  transition: opacity 0.25s, transform 0.45s var(--motion-ease);
+}
+
+.menu-preview img {
+  height: 100%;
+  object-fit: contain;
+}
+
+.menu-preview.active {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.classics-stage {
+  position: relative;
+}
+
+.classics-sticky {
+  min-width: 0;
+}
+
+.classics-viewport {
+  overflow: hidden;
+}
+
+.classics-track {
+  display: flex;
+  gap: 16px;
+  will-change: transform;
+}
+
+.classics-track .product-card {
+  flex: 0 0 calc((100% - 32px) / 2.45);
+  min-width: 0;
+}
+
+.classics-track .photo img {
+  aspect-ratio: 1.05;
+  object-fit: contain;
+}
+
+.classics-controls {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin: 24px 0 0;
+}
+
+.classics-controls .journey-meter {
+  flex: 1;
+  margin: 0;
+}
+
+.classics-controls button {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 99px;
+  width: 44px;
+  height: 44px;
+  font-size: 18px;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.classics-controls button:hover {
+  background: var(--ink-soft);
+  border-color: var(--ink-soft);
+  color: var(--surface);
+}
+
+.classics-counter {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--muted-dark);
+  min-width: 48px;
+  text-align: center;
+}
+
+.motion-ready .story-band > img {
+  transform: translate3d(0, var(--story-shift, 0px), 0) scale(1.18);
+  will-change: transform;
+}
+
+.motion-ready .story-band > div {
+  transform: translate3d(0, var(--story-text-shift, 0px), 0);
+}
+
+.motion-ready .mini-grid a {
+  transition: transform 0.4s var(--motion-ease), border-color 0.25s ease;
+}
+
+.motion-ready .mini-grid a:hover {
+  transform: translateY(-6px);
+}
+
+.motion-ready .footer-word {
+  overflow: hidden;
+}
+
+.motion-ready .footer-word > span {
+  display: block;
+  opacity: 0;
+  transform: translateY(36px);
+  transition: transform 0.95s var(--motion-ease), opacity 0.95s var(--motion-ease);
+}
+
+.motion-ready .footer-word.is-in > span {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.motion-ready .pill {
+  transition: background 0.3s, border-color 0.3s, transform 0.3s var(--motion-ease);
+}
+
+.motion-ready .pill:hover {
+  transform: translateY(-2px);
+}
+
+@media (min-width: 900px) and (min-height: 660px) {
+  .journey-stage.is-pinned {
+    height: calc(var(--journey-height, 540px) + 165vh);
+  }
+  .journey-stage.is-pinned .journey-sticky {
+    position: sticky;
+    top: var(--pin-top);
+  }
+  .journey-stage.is-pinned .step-photo {
+    height: clamp(280px, calc(100vh - 255px), 490px);
+  }
+  .journey-stage.is-pinned .step-panel {
+    min-height: 0;
+  }
+  .classics-stage.is-pinned {
+    height: calc(var(--classics-height, 500px) + 100vh);
+  }
+  .classics-stage.is-pinned .classics-sticky {
+    position: sticky;
+    top: var(--pin-top);
+  }
+  .classics-stage.is-pinned .classics-track .photo img {
+    max-height: calc(100vh - 245px);
+  }
+}
+
+@media (max-width: 899px), (max-height: 659px) {
+  .classics-viewport {
+    overflow: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+  }
+  .classics-track .product-card {
+    flex-basis: 58%;
+    scroll-snap-align: start;
+  }
+  .classics-track {
+    transform: none !important;
+    will-change: auto;
+  }
+  .journey-guide .scroll-hint {
+    display: none;
+  }
+}
+
+@media (max-width: 650px) {
+  .classics-track .product-card {
+    flex-basis: 76%;
+  }
+  .classics-controls {
+    margin-top: 12px;
+  }
+  .motion-ready .hero-main img,
+  .motion-ready .hero-small img {
+    transform: scale(1.06);
+  }
+  .journey-guide {
+    font-size: 9px;
+  }
+  .motion-ready .motion-reveal {
+    transform: translateY(20px);
+  }
+  .motion-ready .motion-reveal.is-in {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-ready .hero-runway {
+    height: auto;
+  }
+  .intro-ready .intro-curtain {
+    position: relative;
+    top: auto;
+  }
+  .intro-wordmark {
+    opacity: 1;
+    transform: none;
+  }
+  .intro-media {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+  .intro-visual {
+    transform: none;
+  }
+  .intro-copy:not([hidden]) {
+    display: none;
+  }
+  .intro-note,
+  .intro-hint {
+    opacity: 1;
+  }
+  .motion-ready .motion-reveal,
+  .motion-ready .motion-photo,
+  .motion-ready .footer-word > span {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+  }
+  .motion-ready .hero-main img,
+  .motion-ready .hero-small img,
+  .motion-ready .story-band > img {
+    transform: none;
+  }
+  .motion-progress {
+    display: none;
+  }
+}

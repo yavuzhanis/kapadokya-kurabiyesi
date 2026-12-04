@@ -1,0 +1,133 @@
+{
+  "products": [
+    {
+      "id": "almond-cookie",
+      "slug": "bademli-kapadokya-kurabiyesi",
+      "page": "project-02.html",
+      "published": true,
+      "image": "img/brand/floral-tin.webp",
+      "image_mobile": "img/brand/floral-tin-800.webp",
+      "packaging_image": "img/brand/floral-tin.webp",
+      "asset_status": "supplied_packaging_design_visualizations",
+      "net_weight": null,
+      "shelf_life": null,
+      "price": null,
+      "sku": null,
+      "translations": {
+        "tr": {
+          "name": "Bademli Kapadokya Kurabiyesi",
+          "description": "Badem ve badem ununu tereyağı ve mahlep aromasıyla buluşturan bademli kurabiye."
+        },
+        "en": {
+          "name": "Cappadocia Almond Cookies",
+          "description": "An almond cookie combining almonds and almond flour with butter and mahleb."
+        }
+      },
+      "gallery": [
+        {
+          "image": "img/brand/floral-tin.webp",
+          "width": 1600,
+          "height": 1289,
+          "labels": {
+            "tr": "Çiçekli metal kutu",
+            "en": "Floral tin"
+          },
+          "captions": {
+            "tr": "Çiçekli metal kutu tasarımı",
+            "en": "Floral tin design"
+          },
+          "alt": {
+            "tr": "Çiçekli metal kutu tasarımı",
+            "en": "Floral tin design"
+          }
+        },
+        {
+          "image": "img/brand/copper-tin.webp",
+          "width": 1600,
+          "height": 1289,
+          "labels": {
+            "tr": "Bakır tonlu metal kutu",
+            "en": "Copper tin"
+          },
+          "captions": {
+            "tr": "Bakır tonlu metal kutu tasarımı",
+            "en": "Copper tin design"
+          },
+          "alt": {
+            "tr": "Bakır tonlu metal kutu tasarımı",
+            "en": "Copper tin design"
+          }
+        },
+        {
+          "image": "img/brand/floral-carton.webp",
+          "width": 1600,
+          "height": 1289,
+          "labels": {
+            "tr": "Çiçekli kutu",
+            "en": "Floral carton"
+          },
+          "captions": {
+            "tr": "Çiçekli kutu tasarımı",
+            "en": "Floral carton design"
+          },
+          "alt": {
+            "tr": "Çiçekli kutu tasarımı",
+            "en": "Floral carton design"
+          }
+        },
+        {
+          "image": "img/brand/copper-carton.webp",
+          "width": 1600,
+          "height": 1289,
+          "labels": {
+            "tr": "Bakır tonlu kutu",
+            "en": "Copper carton"
+          },
+          "captions": {
+            "tr": "Bakır tonlu kutu tasarımı",
+            "en": "Copper carton design"
+          },
+          "alt": {
+            "tr": "Bakır tonlu kutu tasarımı",
+            "en": "Copper carton design"
+          }
+        },
+        {
+          "image": "img/brand/floral-lid.webp",
+          "width": 1600,
+          "height": 994,
+          "labels": {
+            "tr": "Kapak illüstrasyonu",
+            "en": "Lid artwork"
+          },
+          "captions": {
+            "tr": "Kapak deseni",
+            "en": "Lid design"
+          },
+          "alt": {
+            "tr": "Kapak deseni",
+            "en": "Lid design"
+          }
+        },
+        {
+          "image": "img/products/almond-cookies.webp",
+          "width": 1600,
+          "height": 1067,
+          "labels": {
+            "tr": "Bademli kurabiye",
+            "en": "Almond cookies"
+          },
+          "alt": {
+            "tr": "Tabak üzerinde bademli kurabiye sunumu.",
+            "en": "Almond cookies presented on a plate."
+          },
+          "captions": {
+            "tr": "Bademli kurabiye sunumu · örnek fotoğraf",
+            "en": "Almond cookies · sample photograph"
+          }
+        }
+      ],
+      "artwork_manifest": "data/artwork.json"
+    }
+  ]
+}

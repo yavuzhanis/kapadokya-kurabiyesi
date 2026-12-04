@@ -1,0 +1,137 @@
+{
+  "documents": [
+    {
+      "path": "BELGELER/KUTU_İÇİ_TEXT2 [Recovered].pdf",
+      "pages": 2,
+      "sha256": "93d6a69221afd50335d0781d102d68e826576eaa3256ccb95db2ead88d468fe1"
+    },
+    {
+      "path": "BELGELER/ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 0/ÜRETİM_TEMPLATE_CMYK_2KUTU.ai",
+      "pages": 3,
+      "sha256": "f3ba1afca338e1c0cd61b3a4b6fda4f391abe5a8b0ef97486d58bd4019223737"
+    },
+    {
+      "path": "BELGELER/metal kutular/103_166_METAL_ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 1/103_166_METAL_ÜRETİM_TEMPLATE_CMYK_2KUTU.ai",
+      "pages": 14,
+      "sha256": "4eb00ff9a09dc72bac52ac825af89b978423bf6d81997c337c061c965cfcc1bf"
+    },
+    {
+      "path": "BELGELER/metal kutular/115_190_METAL_ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 1/115_190_METAL_ÜRETİM_TEMPLATE_CMYK_2KUTU.ai",
+      "pages": 14,
+      "sha256": "5a3eaa6ad89430be93dae078e8f54bd7c258711f61fa166130850646689190f1"
+    }
+  ],
+  "assets": {
+    "img/brand/floral-carton.webp": {
+      "source": "BELGELER/ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 0/Links/openart-image_1795599228241_e21cf1c0_1795599228765_e44bd3cc.png",
+      "source_sha256": "7bb9c8f39c362ad67690e519969c175d2b28d85d97ee94685ace1d18cd938536",
+      "kind": "supplied_packaging_visualization",
+      "width": 1600,
+      "height": 1289,
+      "mobile": "img/brand/floral-carton-800.webp"
+    },
+    "img/brand/copper-carton.webp": {
+      "source": "BELGELER/ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 0/Links/openart-image_1796041494851_83dbe548_1796041495349_695b10e3.png",
+      "source_sha256": "e8ec1265f7e1ae4b312001a41ef53771d4eb9f886427f4a3a738e4c65ffd89f5",
+      "kind": "supplied_packaging_visualization",
+      "width": 1600,
+      "height": 1289,
+      "mobile": "img/brand/copper-carton-800.webp"
+    },
+    "img/brand/floral-tin.webp": {
+      "source": "BELGELER/metal kutular/115_190_METAL_ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 1/Links/openart-image_1795601202705_09eb0753_1795601202907_62f89578.png",
+      "source_sha256": "a4ba6fbc6c376e9b941212176d3755005ea24cbd5566d6a63eae32fc5bf2935a",
+      "kind": "supplied_packaging_visualization",
+      "width": 1600,
+      "height": 1289,
+      "mobile": "img/brand/floral-tin-800.webp"
+    },
+    "img/brand/copper-tin.webp": {
+      "source": "BELGELER/metal kutular/115_190_METAL_ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 1/Links/openart-image_1796044496568_d1ba1aa1_1796044497722_76a71799.png",
+      "source_sha256": "01d8c4fcc2b3cd298be397b140fb55a24d6f0d1afaf0edc2e913d94de6ac7c04",
+      "kind": "supplied_packaging_visualization",
+      "width": 1600,
+      "height": 1289,
+      "mobile": "img/brand/copper-tin-800.webp"
+    },
+    "img/brand/almond-blossom.webp": {
+      "source": "BELGELER/ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 0/Links/3a.png",
+      "source_sha256": "24e5670348ba1661de6e6f8a51be4f4e7e12786d419be8e2df21593d28cbfe57",
+      "kind": "supplied_illustration",
+      "width": 640,
+      "height": 555
+    },
+    "img/brand/almond-branch.webp": {
+      "source": "BELGELER/ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 0/Links/2a.png",
+      "source_sha256": "2174faf95f9585a457cec9c53823227be8192ffd0b480335e9be5a017a680764",
+      "kind": "supplied_illustration",
+      "width": 640,
+      "height": 892
+    },
+    "img/brand/heritage-balloon.webp": {
+      "source": "BELGELER/ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 0/Links/tc_balon.png",
+      "source_sha256": "e3b81d2f99bd9af0ed9213296174a1f3a8dc32a161b36ac5f7e911688905a714",
+      "kind": "supplied_illustration",
+      "width": 400,
+      "height": 549
+    },
+    "img/brand/pasabaglari-illustration.webp": {
+      "source": "BELGELER/ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 0/Links/paşabağları.png",
+      "source_sha256": "d24e1622ccfa6d7043f1dad5e9cfae867b0cc657a770d0710fdde883a3fea67a",
+      "kind": "supplied_illustration",
+      "width": 1200,
+      "height": 896
+    },
+    "img/brand/floral-lid.webp": {
+      "source": "BELGELER/metal kutular/115_190_METAL_ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 1/115_190_METAL_ÜRETİM_TEMPLATE_CMYK_2KUTU.ai",
+      "source_sha256": "5a3eaa6ad89430be93dae078e8f54bd7c258711f61fa166130850646689190f1",
+      "kind": "flat_packaging_artwork",
+      "width": 1600,
+      "height": 994,
+      "page": 8,
+      "mobile": "img/brand/floral-lid-800.webp"
+    },
+    "img/brand/taste-of-cappadocia.webp": {
+      "source": "BELGELER/metal kutular/115_190_METAL_ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 1/115_190_METAL_ÜRETİM_TEMPLATE_CMYK_2KUTU.ai",
+      "source_sha256": "5a3eaa6ad89430be93dae078e8f54bd7c258711f61fa166130850646689190f1",
+      "kind": "extracted_brand_seal",
+      "width": 400,
+      "height": 400,
+      "page": 8,
+      "clip": [
+        242.0,
+        204.0,
+        316.0,
+        278.0
+      ]
+    },
+    "img/brand/story-card.webp": {
+      "source": "BELGELER/KUTU_İÇİ_TEXT2 [Recovered].pdf",
+      "source_sha256": "93d6a69221afd50335d0781d102d68e826576eaa3256ccb95db2ead88d468fe1",
+      "kind": "supplied_story_card",
+      "width": 1600,
+      "height": 1135,
+      "page": 1,
+      "mobile": "img/brand/story-card-800.webp"
+    }
+  },
+  "font": {
+    "path": "css/fonts/Cinzel-Variable.woff2",
+    "source": "BELGELER/ÜRETİM_TEMPLATE_CMYK_2KUTU_Folder 0/Fonts/Cinzel-VariableFont_wght.ttf",
+    "source_sha256": "3192c4e40421bf2824f40f5b0eba1047eacfa7b08d6e8ba6941b803e701a29bf",
+    "license": "SIL Open Font License 1.1",
+    "license_file": "css/fonts/Cinzel-OFL.txt"
+  },
+  "review": {
+    "packaging": "Supplied OpenArt visualizations are design images, not verified photographs of manufactured products.",
+    "story": "The PDF story matches the existing approved copy. Keep icerik.md as text source; do not copy the PDF punctuation typo.",
+    "excluded": [
+      "Lorem ipsum ingredient blocks",
+      "cyan spot-colour separations",
+      "die lines",
+      "duplicate artboards",
+      "unconfirmed product weight, shelf life and pricing"
+    ],
+    "seal": "Taste of Cappadocia brand seal; does not assert institutional affiliation."
+  }
+}

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="robots" content="noindex, follow"/>
+<title>Our story · Hikâyemiz</title>
+<script>
+const languages = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+const language = languages.find(value => /^(tr|en)(-|$)/i.test(value)) || 'en';
+location.replace((/^tr(-|$)/i.test(language) ? '../tr/' : '../') + 'project-01.html#story');
+</script>
+</head>
+<body>
+<p><a href="../project-01.html#story" lang="en">Read our story</a></p>
+<p><a href="../tr/project-01.html#story" lang="tr">Hikâyemizi okuyun</a></p>
+</body>
+</html>

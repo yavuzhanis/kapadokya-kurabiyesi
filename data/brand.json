@@ -1,0 +1,482 @@
+{
+  "stockists_enabled": true,
+  "commerce_enabled": false,
+  "languages": {
+    "tr": {
+      "brand": "Kapadokya Kurabiyesi",
+      "tagline": "Kapadokya’dan bir hatıra.",
+      "navigation": [
+        [
+          "index.html",
+          "Anasayfa"
+        ],
+        [
+          "about.html",
+          "Hakkımızda"
+        ],
+        [
+          "project-03.html",
+          "Satış Noktaları"
+        ],
+        [
+          "contact.html",
+          "İletişim"
+        ]
+      ],
+      "footer": [
+        [
+          "index.html",
+          "Anasayfa"
+        ],
+        [
+          "about.html",
+          "Hakkımızda"
+        ],
+        [
+          "project-03.html",
+          "Satış Noktaları"
+        ]
+      ],
+      "pages": {
+        "index.html": {
+          "title": "Kapadokya’dan gastronomik bir hatıra",
+          "description": "Kapadokya Bademli Kurabiyesi. Ürün, kutu tasarımları, içerik bilgileri ve satış noktaları.",
+          "hero": [
+            "Kapadokya",
+            "Kurabiyesi"
+          ]
+        },
+        "project-01.html": {
+          "title": "Hikâyemiz",
+          "description": "Kapadokya Kurabiyesi’nin ilhamını keşfedin: Anadolu’nun mutfak mirası, badem ağaçları ve bir yolculuğun tadında saklı hatırası.",
+          "hero": [
+            "Bir yolculuk",
+            "Bir hatıra"
+          ]
+        },
+        "works.html": {
+          "title": "Ürünlerimiz",
+          "description": "Bademli Kapadokya Kurabiyesi ve metal / karton kutu tasarımları.",
+          "hero": [
+            "Bir lezzet",
+            "Nice hatıra"
+          ]
+        },
+        "about.html": {
+          "title": "Hakkımızda",
+          "description": "Kapadokya Kurabiyesi’nin hikâyesi ve ilham aldığı mutfak kültürü.",
+          "hero": [
+            "Kapadokya’dan",
+            "Bir hatıra"
+          ]
+        },
+        "project-02.html": {
+          "title": "Bademli Kapadokya Kurabiyesi",
+          "description": "Bademli Kapadokya Kurabiyesi, kutu tasarımları ve A / B numunelerinin içerikleri.",
+          "hero": [
+            "Bademli",
+            "Bir hatıra"
+          ]
+        },
+        "project-03.html": {
+          "title": "Satış Noktaları",
+          "description": "Kapadokya Kurabiyesi satış noktalarını harita ve konum kartlarıyla keşfedin. Bölge ve mekân türüne göre arayın, Google Haritalar’da yol tarifi açın.",
+          "hero": [
+            "Buluşacağımız",
+            "Yerler"
+          ]
+        },
+        "project-04.html": {
+          "title": "Kurumsal & Oteller",
+          "description": "Oteller, kurumsal armağanlar ve perakende iş birlikleri için Kapadokya’dan gastronomik bir hatıra: Kapadokya Kurabiyesi.",
+          "hero": [
+            "Paylaşılacak",
+            "Bir hatıra"
+          ]
+        },
+        "contact.html": {
+          "title": "İletişim",
+          "description": "Ürün, satış noktaları, otel tedariki ve kurumsal hediye talepleri.",
+          "hero": [
+            "Bir merhaba",
+            "Bir başlangıç"
+          ]
+        },
+        "partners.html": {
+          "title": "İştiraklarımız ve İş Birlikleri",
+          "description": "Kapadokya Kurabiyesi iştirakları, destek verenler ve iş birliği bilgileri.",
+          "hero": [
+            "Aynı topraklardan",
+            "Aynı değerlerle"
+          ]
+        }
+      },
+      "copy": {
+        "collection_intro": "Bademli Kapadokya Kurabiyesi ve kutu tasarımları.",
+        "inspiration_heading": "Kapadokya’nın mutfağından",
+        "inspiration_intro": "Kapadokya Kurabiyesi, Anadolu’nun bademli kurabiye geleneğinden ve bölgenin mutfak kültüründen ilham alır.",
+        "inspiration_lead": "Kapadokya’nın vadilerinde, bağlarında ve taş evlerinin bahçelerinde yetişen badem, kurabiyemizin de temel lezzetlerinden biri.",
+        "inspiration_quote": "Bir yolculuğu bazen tek bir tat hatırlatır.",
+        "inspiration_titles": [
+          "Kapadokya",
+          "Badem",
+          "Hatıra kutusu"
+        ],
+        "inspiration_paragraphs": [
+          "Kapadokya’nın mutfak kültürü, burada yaşamış farklı toplulukların birikimini taşır. Kurabiyemizin çıkış noktası bu gelenektir.",
+          "Badem ve badem unu, tereyağı ve mahleple bir araya gelir.",
+          "Çiçekli ve bakır tonlu metal ve karton kutu tasarımları, Kapadokya’dan götürülecek bir hediye için hazırlandı."
+        ],
+        "production_heading": "Reçetemiz",
+        "production_intro": "Badem ve badem unu, tereyağı ve mahlep aromasıyla bir araya geliyor.",
+        "production_details": "A ve B numunelerinin içerikleri aşağıda ayrı ayrı verilmiştir. Satın aldığınız ürünün güncel içerik ve alerjen bilgileri için ambalajını kontrol edin.",
+        "product_specs": "Net miktar, saklama koşulları ve raf ömrü bilgileri nihai ürün ambalajı doğrulandığında burada paylaşılacaktır.",
+        "keepsake_copy": "Kutunun içindeki kart, Kapadokya’nın mutfak kültürünü ve bademli kurabiyenin hikâyesini anlatıyor.",
+        "stockists_intro": "Örnek satış noktaları, bölge filtreleri ve konum haritası.",
+        "stockists_status": "Demo satış noktalarını haritada keşfedin.",
+        "corporate_intro": "Otel tedariki, kurumsal hediyeler ve perakende satış talepleri.",
+        "corporate_details": "Otel tedariki, kurumsal hediye ve satış noktası talepleri için kullanım alanını, tahmini adedi ve teslimat tarihini belirtin.",
+        "contact_intro": "Ürün, satış noktaları, otel tedariki ve kurumsal hediyelerle ilgili sorularınız için.",
+        "contact_titles": [
+          "Ürün hakkında",
+          "Oteller ve mağazalar",
+          "Kurumsal hediyeler"
+        ],
+        "contact_paragraphs": [
+          "Kurabiye, içerik ve kutu tasarımlarıyla ilgili sorular.",
+          "Otel tedariki ve perakende satış talepleri.",
+          "Adet, tarih ve teslimat yeri bilgilerinizi mesajınıza ekleyin."
+        ],
+        "form_note": "Mesaj gönderimi henüz açık değil. Formu doldurup bilgilerinizi kontrol edebilirsiniz; bu aşamada mesaj gönderilmez.",
+        "form_status": "Bilgileriniz aşağıda. Mesajınız henüz gönderilmedi.",
+        "inquiry_types": [
+          [
+            "individual",
+            "Bireysel soru"
+          ],
+          [
+            "hotel",
+            "Otel tedariki"
+          ],
+          [
+            "retail",
+            "Perakende iş birliği"
+          ],
+          [
+            "corporate",
+            "Kurumsal armağan"
+          ],
+          [
+            "other",
+            "Diğer"
+          ]
+        ],
+        "cards": [
+          {
+            "eyebrow": "İlk ürünümüz",
+            "title": "Bademli Kapadokya Kurabiyesi",
+            "text": "Badem, tereyağı ve mahlep etrafında şekillenen; bir yolculuğun hatırasını paylaşmaya davet eden ilk lezzetimiz.",
+            "href": "project-02.html",
+            "cta": "Ürünü keşfedin"
+          },
+          {
+            "eyebrow": "Üretim Anlayışımız",
+            "title": "Reçetenin ardındaki özen",
+            "text": "Geleneksel lezzetlerden ilham alan yaklaşımımızı ve ayrı sunulan numune içeriklerini keşfedin.",
+            "href": "project-02.html#production",
+            "cta": "Yaklaşımımız"
+          },
+          {
+            "eyebrow": "Kapadokya’dan İlham",
+            "title": "Lezzetin ait olduğu yer",
+            "text": "Vadiler, badem ağaçları ve paylaşmanın kültürü: markamıza ilham veren Kapadokya.",
+            "href": "about.html",
+            "cta": "İlhamı keşfedin"
+          },
+          {
+            "eyebrow": "Hatıra kutusu",
+            "title": "Paylaşılacak bir armağan",
+            "text": "Sevdiklerinize, misafirlerinize ve iş ortaklarınıza Kapadokya’dan gastronomik bir hatıra.",
+            "href": "project-04.html",
+            "cta": "Kurumsal & Oteller"
+          }
+        ],
+        "stockists_update": "Demo kayıtlar ortak konum veri kaynağından okunur.",
+        "stockists_partnership": "Satış noktası başvurusu",
+        "stockists_product": "Ürünü inceleyin"
+      },
+      "home_discover": {
+        "eyebrow": "Kapadokya’dan bir hatıra",
+        "title": [
+          "Bir yolculuk biter.",
+          "Hatırası kalır."
+        ],
+        "text": "Badem ve badem unu, tereyağı ve mahlep aromasıyla bir araya geliyor. Metal ve karton kutu tasarımlarımızı ürün sayfasında inceleyebilirsiniz.",
+        "primary": "Ürünü inceleyin",
+        "secondary": "Bizi tanıyın",
+        "photo_caption": "Çiçekli metal kutu tasarımı",
+        "paths": [
+          [
+            "about.html",
+            "Hakkımızda",
+            "Her lezzetin bir hikâyesi var."
+          ],
+          [
+            "project-03.html",
+            "Satış Noktaları",
+            "Yollarımız nerede kesişir?"
+          ],
+          [
+            "contact.html",
+            "İletişim",
+            "Bir merhaba ile başlayalım."
+          ]
+        ],
+        "slide_notes": [
+          "Kapadokya’dan bir hatıra.",
+          "Bir lezzeti, bir yolculuğun hatırasıyla birlikte taşıyın.",
+          "İlhamını bir coğrafyanın mutfak hafızasından alan marka.",
+          "Misafirlerinize ve sevdiklerinize Kapadokya’dan bir hatıra."
+        ]
+      }
+    },
+    "en": {
+      "brand": "Cappadocia Cookies",
+      "tagline": "A Memory of Cappadocia.",
+      "navigation": [
+        [
+          "index.html",
+          "Home"
+        ],
+        [
+          "about.html",
+          "About Us"
+        ],
+        [
+          "project-03.html",
+          "Stockists"
+        ],
+        [
+          "contact.html",
+          "Contact"
+        ]
+      ],
+      "footer": [
+        [
+          "index.html",
+          "Home"
+        ],
+        [
+          "about.html",
+          "About Us"
+        ],
+        [
+          "project-03.html",
+          "Stockists"
+        ]
+      ],
+      "pages": {
+        "index.html": {
+          "title": "A culinary keepsake from Cappadocia",
+          "description": "Cappadocia Almond Cookies. The cookie, packaging designs, ingredient information and stockists.",
+          "hero": [
+            "Cappadocia",
+            "Cookies"
+          ]
+        },
+        "project-01.html": {
+          "title": "Our Story",
+          "description": "Discover the inspiration behind Cappadocia Cookies: Anatolian culinary heritage, almond trees and the memories a single taste can bring back.",
+          "hero": [
+            "A journey",
+            "A memory"
+          ]
+        },
+        "works.html": {
+          "title": "Our Cookies",
+          "description": "Cappadocia Almond Cookies and our tin and carton designs.",
+          "hero": [
+            "One taste",
+            "Many memories"
+          ]
+        },
+        "about.html": {
+          "title": "About Us",
+          "description": "The story of Cappadocia Cookies and the food culture that inspired it.",
+          "hero": [
+            "From Cappadocia",
+            "With a memory"
+          ]
+        },
+        "project-02.html": {
+          "title": "Cappadocia Almond Cookies",
+          "description": "Cappadocia Almond Cookies, packaging designs and ingredients for samples A and B.",
+          "hero": [
+            "An almond",
+            "Keepsake"
+          ]
+        },
+        "project-03.html": {
+          "title": "Stockists",
+          "description": "Explore Cappadocia Cookies stockists with a map and place cards. Search by area and venue type, then open directions in Google Maps.",
+          "hero": [
+            "Places to",
+            "Find a memory"
+          ]
+        },
+        "project-04.html": {
+          "title": "Corporate & Hotels",
+          "description": "A culinary keepsake from Cappadocia for hotel guests, corporate gifts and retail partnerships. Discover Cappadocia Cookies.",
+          "hero": [
+            "A memory",
+            "To share"
+          ]
+        },
+        "contact.html": {
+          "title": "Contact",
+          "description": "Product questions, stockists, hotel supply and corporate gift enquiries.",
+          "hero": [
+            "A hello",
+            "A beginning"
+          ]
+        },
+        "partners.html": {
+          "title": "Affiliates and Partnerships",
+          "description": "Cappadocia Cookies affiliates, supporters and partnerships.",
+          "hero": [
+            "The same land",
+            "Shared values"
+          ]
+        }
+      },
+      "copy": {
+        "collection_intro": "Cappadocia Almond Cookies and our packaging designs.",
+        "inspiration_heading": "From the kitchens of Cappadocia",
+        "inspiration_intro": "Cappadocia Cookies takes its inspiration from Anatolia’s almond cookie tradition and the region’s food culture.",
+        "inspiration_lead": "Almond trees grow in Cappadocia’s valleys, vineyards and stone-house gardens. Almonds are also one of the main flavours in our cookie.",
+        "inspiration_quote": "Sometimes a single taste brings a journey back.",
+        "inspiration_titles": [
+          "Cappadocia",
+          "Almonds",
+          "The keepsake tin"
+        ],
+        "inspiration_paragraphs": [
+          "The food culture of Cappadocia reflects the communities that have lived here. Our cookie draws on this tradition.",
+          "Almonds and almond flour come together with butter and mahleb.",
+          "Floral and copper-toned tin and carton designs, made for a gift from Cappadocia."
+        ],
+        "production_heading": "Our recipe",
+        "production_intro": "Almonds and almond flour, with the flavours of butter and mahleb.",
+        "production_details": "The ingredients for samples A and B are listed separately below. Check the packaging of your purchased product for its current ingredients and allergens.",
+        "product_specs": "Net weight, storage conditions and shelf life will be shared here once the final product packaging has been confirmed.",
+        "keepsake_copy": "The card inside the tin tells the story of Cappadocia’s food culture and the almond cookie.",
+        "stockists_intro": "Demo stockists, area filters and an interactive map.",
+        "stockists_status": "Explore the demo stockists on the map.",
+        "corporate_intro": "Hotel supply, corporate gifts and retail enquiries.",
+        "corporate_details": "For hotel supply, corporate gifts or retail enquiries, include your intended use, approximate quantity and delivery date.",
+        "contact_intro": "Questions about the cookie, stockists, hotel supply and corporate gifts.",
+        "contact_titles": [
+          "About the cookie",
+          "Hotels and stores",
+          "Corporate gifts"
+        ],
+        "contact_paragraphs": [
+          "Questions about ingredients and packaging.",
+          "Hotel supply and retail enquiries.",
+          "Include the quantity, date and delivery location in your message."
+        ],
+        "form_note": "Message sending is not available yet. You can fill in the form and review your details; no message will be sent.",
+        "form_status": "Your details are shown below. Your message has not been sent.",
+        "inquiry_types": [
+          [
+            "individual",
+            "Individual question"
+          ],
+          [
+            "hotel",
+            "Hotel supply"
+          ],
+          [
+            "retail",
+            "Retail partnership"
+          ],
+          [
+            "corporate",
+            "Corporate gift"
+          ],
+          [
+            "other",
+            "Other"
+          ]
+        ],
+        "cards": [
+          {
+            "eyebrow": "Our first creation",
+            "title": "Cappadocia Almond Cookies",
+            "text": "Our first cookie, with a flavour story centred on almonds, butter and mahleb. An invitation to share the memory of a journey.",
+            "href": "project-02.html",
+            "cta": "Explore the cookie"
+          },
+          {
+            "eyebrow": "Our Approach",
+            "title": "Care behind the recipe",
+            "text": "Explore our approach inspired by traditional flavours and the separately listed ingredients of our samples.",
+            "href": "project-02.html#production",
+            "cta": "Our approach"
+          },
+          {
+            "eyebrow": "Inspired by Cappadocia",
+            "title": "Where the story begins",
+            "text": "Valleys, almond trees and a culture of sharing: the Cappadocia that inspires our brand.",
+            "href": "about.html",
+            "cta": "Find our inspiration"
+          },
+          {
+            "eyebrow": "The keepsake tin",
+            "title": "A thoughtful gift to share",
+            "text": "A culinary memory of Cappadocia for the people you love, your guests and your business partners.",
+            "href": "project-04.html",
+            "cta": "Corporate & Hotels"
+          }
+        ],
+        "stockists_update": "Demo records are read from the shared location data source.",
+        "stockists_partnership": "Become a stockist",
+        "stockists_product": "View the cookie"
+      },
+      "home_discover": {
+        "eyebrow": "A keepsake from Cappadocia",
+        "title": [
+          "A journey ends.",
+          "The memory stays."
+        ],
+        "text": "Almonds and almond flour, with the flavours of butter and mahleb. View our tin and carton designs on the product page.",
+        "primary": "View the cookie",
+        "secondary": "Get to know us",
+        "photo_caption": "Floral tin design",
+        "paths": [
+          [
+            "about.html",
+            "About Us",
+            "Every flavour has a story."
+          ],
+          [
+            "project-03.html",
+            "Stockists",
+            "Where our paths will meet."
+          ],
+          [
+            "contact.html",
+            "Contact",
+            "It starts with a hello."
+          ]
+        ],
+        "slide_notes": [
+          "A Memory of Cappadocia.",
+          "Bring a flavour home, together with the memory of a journey.",
+          "A brand inspired by the culinary memory of a place.",
+          "A memory of Cappadocia for your guests and the people you love."
+        ]
+      }
+    }
+  }
+}
